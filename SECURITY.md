@@ -1,7 +1,7 @@
 ## Security Policy
 
 ### Reporting a Vulnerability
-If you discover a security vulnerability, please report it by emailing [INSERT SECURITY CONTACT EMAIL].
+If you discover a security vulnerability, please report it by emailing [support@tandem-it.nl](mailto:support@tandem-it.nl).
 
 Please include:
 - A description of the vulnerability
