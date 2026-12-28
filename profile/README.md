@@ -13,4 +13,15 @@ Voor meer informatie over ons bedrijf, zie onze website: https://tandem-it.nl/
 
 
 <!-- PROJECTS:START -->
+## 🚀 Projecten
+
+- ### 🧑‍💻 **[web-app](https://github.com/TandemIT/web-app)**
+   ![Svelte](https://img.shields.io/badge/-Svelte-blue) ![Stars](https://img.shields.io/badge/⭐-0-yellow) ![Forks](https://img.shields.io/badge/🔀-0-orange)
+
+   De website van Tandem IT	
+- ### 🧑‍💻 **[manifests](https://github.com/TandemIT/manifests)**
+   ![Shell](https://img.shields.io/badge/-Shell-blue) ![Stars](https://img.shields.io/badge/⭐-0-yellow) ![Forks](https://img.shields.io/badge/🔀-0-orange)
+
+   Self-hosted Git-platform voor Open ICT op Talos	
+
 <!-- PROJECTS:END -->
