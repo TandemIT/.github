@@ -11,3 +11,6 @@ Ook houden wij ons bezig met de infrastructuur van Open-ICT zelf.
 Voor meer informatie over ons bedrijf, zie onze website: https://tandem-it.nl/
 
 
+
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
